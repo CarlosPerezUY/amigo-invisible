@@ -12,7 +12,7 @@ Abrir http://localhost:3000. Para ejecutar las pruebas, `npm test`.
 
 ## Fechas
 
-Por defecto: pistas diarias del 10 al 17 de diciembre de 2026; expediente desde el 18 de diciembre a las 00:00 de Uruguay. Configurar `FINAL_DATE` (AAAA-MM-DD) en las variables de entorno de Vercel antes de desplegar. La primera pista se publica el 10 de diciembre por defecto. Para otra fecha de inicio, configurar `START_DATE`. Hay 16 pistas únicas; se selecciona una muestra progresiva según la cantidad de días (1 a 16). Los textos están en `lib/calendar.js`.
+Por defecto: pistas diarias del 10 al 18 de diciembre de 2026; expediente desde el 19 de diciembre a las 00:00 de Uruguay. Configurar `FINAL_DATE` (AAAA-MM-DD) en las variables de entorno de Vercel antes de desplegar. La primera pista se publica el 10 de diciembre por defecto. Para otra fecha de inicio, configurar `START_DATE`. Hay 16 pistas únicas; se selecciona una muestra progresiva según la cantidad de días (1 a 16). Los textos están en `lib/calendar.js`.
 
 ## Publicar en Vercel
 
