@@ -1,0 +1,1 @@
+{"name":"archivo-de-diciembre","version":"1.0.0","private":true,"type":"commonjs","scripts":{"dev":"node dev.js","test":"node --test tests.js"},"engines":{"node":"22.x"}}
